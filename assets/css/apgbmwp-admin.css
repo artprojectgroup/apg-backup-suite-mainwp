@@ -1,0 +1,126 @@
+/* APG Backup Suite for MainWP */
+.apgbmwp-table-wrap {
+	overflow-x: auto;
+}
+
+#apgbmwp-sites-table tr.apgbmwp-not-installed td {
+	opacity: 0.55;
+}
+
+#apgbmwp-sites-table tr.apgbmwp-not-installed td:first-child,
+#apgbmwp-sites-table tr.apgbmwp-not-installed td.apgbmwp-result {
+	opacity: 1;
+}
+
+.apgbmwp-state {
+	font-weight: 700;
+}
+
+.apgbmwp-state-ok {
+	color: #16a34a;
+}
+
+.apgbmwp-state-warning,
+.apgbmwp-state-none {
+	color: #b45309;
+}
+
+.apgbmwp-state-error {
+	color: #dc2626;
+}
+
+.apgbmwp-state-running {
+	color: #1d4ed8;
+}
+
+.apgbmwp-muted,
+.apgbmwp-state-not_installed {
+	color: #6b7280;
+}
+
+.apgbmwp-ok {
+	color: #15803d;
+}
+
+.apgbmwp-skipped {
+	color: #6b7280;
+}
+
+.apgbmwp-error {
+	color: #b91c1c;
+}
+
+.apgbmwp-running,
+.apgbmwp-queued {
+	color: #1d4ed8;
+}
+
+/* The widget is wrapped in one element for the JavaScript; without this the wrapper would break
+   the column layout MainWP gives its widgets (header, scrolling body, footer). */
+.apgbmwp-widget {
+	display: contents;
+}
+
+/* Fomantic sets display on messages, fields and flex rows, which beats the hidden attribute. */
+#apgbmwp-page [hidden],
+.apgbmwp-widget [hidden] {
+	display: none !important;
+}
+
+#apgbmwp-page .apgbmwp-summary {
+	margin: 0 0 1em;
+}
+
+.apgbmwp-widget-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4em;
+	align-items: center;
+}
+
+.apgbmwp-widget-result {
+	margin-top: 0.75em;
+	min-height: 1.4em;
+}
+
+.apgbmwp-list {
+	max-height: 18em;
+	overflow-y: auto;
+}
+
+#apgbmwp-bulk-result .apgbmwp-bulk-lines {
+	max-height: 14em;
+	overflow-y: auto;
+}
+
+/* Overview widget: the figures in one row (or two), so the list of sites shows without scrolling. */
+.apgbmwp-overview .ui.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(8.5em, 1fr));
+	gap: 0.75em;
+	margin: 0 0 1em;
+}
+
+.apgbmwp-overview .ui.cards::before,
+.apgbmwp-overview .ui.cards::after {
+	content: none;
+}
+
+/* min-width: WordPress gives 255px to its own .card. */
+.apgbmwp-overview .ui.cards > .ui.card {
+	width: auto;
+	min-width: 0;
+	margin: 0;
+}
+
+.apgbmwp-overview .ui.cards > .ui.card > .content {
+	padding: 0.75em;
+}
+
+.apgbmwp-overview .ui.table td:first-child {
+	overflow-wrap: anywhere;
+}
+
+.apgbmwp-overview .ui.table td:last-child {
+	white-space: nowrap;
+}
