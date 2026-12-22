@@ -46,8 +46,7 @@ You can find more [WordPress plugins](https://artprojectgroup.com/wordpress-plug
 == Installation ==
 1. Install the plugin on the site where the MainWP Dashboard runs, in one of the following ways:
  * Upload the `apg-backup-suite-mainwp` folder to the `/wp-content/plugins/` directory via FTP.
- * Upload the full ZIP file via *Plugins -> Add New -> Upload* in the WordPress administration panel.
- * Search for **APG Backup Suite for MainWP** in *Plugins -> Add New* and click *Install Now*.
+ * Download the ZIP of the [latest release](https://github.com/artprojectgroup/apg-backup-suite-mainwp/releases/latest) and upload it via *Plugins -> Add New -> Upload* in the WordPress administration panel.
 2. Activate the plugin through the *Plugins* menu.
 3. Sync your sites in MainWP. The extension page is under *Extensions -> APG Backup Suite for MainWP*.
 
