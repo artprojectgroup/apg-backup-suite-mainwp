@@ -59,6 +59,15 @@ class APGBMWP_Data {
 	const JOB_STATES = array( 'done', 'failed', 'cancelled' );
 
 	/**
+	 * Jobs that do not protect nor change the website: one that fails leaves its backups as they
+	 * were, so the site is not failing (seen with the conversion of an old backup of UpdraftPlus
+	 * whose password was missing). A type this version does not know counts as serious.
+	 *
+	 * @var string[]
+	 */
+	const SIDE_JOBS = array( 'convert', 'export', 'fetch', 'free', 'staging' );
+
+	/**
 	 * Levels of a warning.
 	 *
 	 * @var string[]
@@ -267,6 +276,16 @@ class APGBMWP_Data {
 	}
 
 	/**
+	 * Whether the last job failed and that is a problem of the site.
+	 *
+	 * @param array|null $data Normalized data (null: not installed).
+	 * @return bool
+	 */
+	public static function job_failed( $data ) {
+		return is_array( $data ) && is_array( $data['last_job'] ) && 'failed' === $data['last_job']['status'] && ! in_array( $data['last_job']['type'], self::SIDE_JOBS, true );
+	}
+
+	/**
 	 * State of a site, for the column, the filter and the colour.
 	 *
 	 * @param array|null $data Normalized data (null: not installed).
@@ -285,7 +304,7 @@ class APGBMWP_Data {
 				$critical = true;
 			}
 		}
-		if ( $critical || ( is_array( $data['last_job'] ) && 'failed' === $data['last_job']['status'] ) ) {
+		if ( $critical || self::job_failed( $data ) ) {
 			return 'error';
 		}
 		if ( null === $data['last_backup'] ) {

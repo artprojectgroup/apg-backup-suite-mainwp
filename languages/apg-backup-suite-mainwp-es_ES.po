@@ -1,23 +1,22 @@
-# Copyright (C) 2026 Art Project Group
-# This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: APG Backup Suite for MainWP 0.1.0\n"
+"Project-Id-Version: APG Backup Suite for MainWP 0.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/apg-backup-suite-mainwp\n"
-"POT-Creation-Date: 2026-12-07T08:35:14+00:00\n"
-"PO-Revision-Date: 2026-12-07 09:40+0100\n"
 "Last-Translator: Art Project Group\n"
 "Language-Team: Art Project Group\n"
-"Language: es_ES\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T08:35:14+00:00\n"
+"PO-Revision-Date: 2026-12-07 09:40+0100\n"
+"Language: es_ES\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: apg-backup-suite-mainwp\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
 #. Plugin Name of the plugin
-#: apg-backup-suite-mainwp.php includes/class-apgbmwp-plugin.php:87
+#: apg-backup-suite-mainwp.php
+#: includes/class-apgbmwp-plugin.php:87
 msgid "APG Backup Suite for MainWP"
 msgstr "APG Backup Suite for MainWP"
 
@@ -105,7 +104,8 @@ msgstr "ID del sitio en MainWP, o su dominio o URL."
 msgid "You are not allowed to use APG Backup Suite for MainWP."
 msgstr "No tienes permiso para usar APG Backup Suite for MainWP."
 
-#: includes/class-apgbmwp-abilities.php:604 includes/class-apgbmwp-actions.php:233
+#: includes/class-apgbmwp-abilities.php:604
+#: includes/class-apgbmwp-actions.php:233
 msgid "Site not found."
 msgstr "No se encuentra el sitio."
 
@@ -141,7 +141,8 @@ msgstr "No hay nada en marcha en el sitio."
 msgid "The site has no destination for its backups yet."
 msgstr "El sitio aún no tiene destino para sus copias."
 
-#: includes/class-apgbmwp-actions.php:225 includes/class-apgbmwp-admin.php:103
+#: includes/class-apgbmwp-actions.php:225
+#: includes/class-apgbmwp-admin.php:121
 msgid "The site has no backups yet."
 msgstr "El sitio aún no tiene copias."
 
@@ -161,245 +162,259 @@ msgstr "No tienes permiso para hacer esto."
 msgid "The action failed on the site."
 msgstr "La acción ha fallado en el sitio."
 
-#: includes/class-apgbmwp-admin.php:92
+#: includes/class-apgbmwp-admin.php:110
 msgid "Queued"
 msgstr "En cola"
 
-#: includes/class-apgbmwp-admin.php:93
+#: includes/class-apgbmwp-admin.php:111
 msgid "Running…"
 msgstr "En marcha…"
 
-#: includes/class-apgbmwp-admin.php:94
+#: includes/class-apgbmwp-admin.php:112
 msgid "The request to the Dashboard failed."
 msgstr "La petición al Dashboard ha fallado."
 
-#: includes/class-apgbmwp-admin.php:95
+#: includes/class-apgbmwp-admin.php:113
 msgid "Select at least one site."
 msgstr "Selecciona al menos un sitio."
 
-#: includes/class-apgbmwp-admin.php:96
+#: includes/class-apgbmwp-admin.php:114
 msgid "Choose an action."
 msgstr "Elige una acción."
 
 #. translators: 1: finished sites, 2: total sites.
-#: includes/class-apgbmwp-admin.php:98
+#: includes/class-apgbmwp-admin.php:116
 #, php-format
 msgid "%1$d of %2$d sites processed"
 msgstr "%1$d de %2$d sitios procesados"
 
 #. translators: 1: sites done, 2: sites skipped, 3: sites with errors.
-#: includes/class-apgbmwp-admin.php:100
+#: includes/class-apgbmwp-admin.php:118
 #, php-format
 msgid "Finished: %1$d done, %2$d skipped, %3$d with errors."
 msgstr "Terminado: %1$d hechos, %2$d saltados, %3$d con errores."
 
-#: includes/class-apgbmwp-admin.php:101
+#: includes/class-apgbmwp-admin.php:119
 msgid "The job running on the selected sites stops and what it did is not kept. Continue?"
 msgstr "El trabajo en marcha en los sitios seleccionados se detiene y no se conserva lo que había hecho. ¿Continuar?"
 
-#: includes/class-apgbmwp-admin.php:102
+#: includes/class-apgbmwp-admin.php:120
 msgid "Another task of this extension is still running."
 msgstr "Todavía hay otra tarea de esta extensión en marcha."
 
-#: includes/class-apgbmwp-admin.php:104
+#: includes/class-apgbmwp-admin.php:122
 msgid "kept forever"
 msgstr "se conserva siempre"
 
 #. translators: %d: number of backups not shown.
-#: includes/class-apgbmwp-admin.php:106
+#: includes/class-apgbmwp-admin.php:124
 #, php-format
 msgid "And %d older ones."
 msgstr "Y %d más antiguas."
 
-#: includes/class-apgbmwp-admin.php:120
+#: includes/class-apgbmwp-admin.php:138
 msgid "You do not have permission to use APG Backup Suite for MainWP."
 msgstr "No tienes permiso para usar APG Backup Suite for MainWP."
 
-#: includes/class-apgbmwp-admin.php:141
+#: includes/class-apgbmwp-admin.php:160
 msgid "Data comes from the last sync of each site. Select sites and run an action; each site is processed on its own and its row is refreshed when it finishes. Backups run in the background on each site: refresh the status to follow them."
 msgstr "Los datos vienen de la última sincronización de cada sitio. Selecciona sitios y ejecuta una acción; cada sitio se procesa por separado y su fila se actualiza al terminar. Las copias se hacen en segundo plano en cada sitio: actualiza el estado para seguirlas."
 
-#: includes/class-apgbmwp-admin.php:150
+#: includes/class-apgbmwp-admin.php:169
 msgid "No site has been synced since the extension was installed, so none can show APG Backup Suite yet. Sync your sites in MainWP, or detect them now."
 msgstr "Ningún sitio se ha sincronizado desde que se instaló la extensión, así que ninguno puede mostrar APG Backup Suite todavía. Sincroniza tus sitios en MainWP o detéctalos ahora."
 
 #. translators: %d: number of sites.
-#: includes/class-apgbmwp-admin.php:152
+#: includes/class-apgbmwp-admin.php:171
 #, php-format
 msgid "%d site has not been synced since the extension was installed: it shows as «Not installed» until it is."
 msgid_plural "%d sites have not been synced since the extension was installed: they show as «Not installed» until they are."
 msgstr[0] "%d sitio no se ha sincronizado desde que se instaló la extensión: aparece como «No instalado» hasta que lo haga."
 msgstr[1] "%d sitios no se han sincronizado desde que se instaló la extensión: aparecen como «No instalado» hasta que lo hagan."
 
-#: includes/class-apgbmwp-admin.php:156
+#: includes/class-apgbmwp-admin.php:175
 msgid "Detect APG Backup Suite now"
 msgstr "Detectar APG Backup Suite ahora"
 
-#: includes/class-apgbmwp-admin.php:165
+#: includes/class-apgbmwp-admin.php:184
 msgid "Show"
 msgstr "Mostrar"
 
-#: includes/class-apgbmwp-admin.php:167
+#: includes/class-apgbmwp-admin.php:186
 msgid "Every site"
 msgstr "Todos los sitios"
 
-#: includes/class-apgbmwp-admin.php:174
+#: includes/class-apgbmwp-admin.php:194
 msgid "Action"
 msgstr "Acción"
 
-#: includes/class-apgbmwp-admin.php:176
+#: includes/class-apgbmwp-admin.php:196
 msgid "Choose an action"
 msgstr "Elige una acción"
 
-#: includes/class-apgbmwp-admin.php:177 includes/class-apgbmwp-admin.php:535
+#: includes/class-apgbmwp-admin.php:197
+#: includes/class-apgbmwp-admin.php:658
 msgid "Refresh status"
 msgstr "Actualizar estado"
 
-#: includes/class-apgbmwp-admin.php:178
+#: includes/class-apgbmwp-admin.php:198
 msgid "Back up now: everything"
 msgstr "Hacer copia ahora: todo"
 
-#: includes/class-apgbmwp-admin.php:179
+#: includes/class-apgbmwp-admin.php:199
 msgid "Back up now: files"
 msgstr "Hacer copia ahora: archivos"
 
-#: includes/class-apgbmwp-admin.php:180
+#: includes/class-apgbmwp-admin.php:200
 msgid "Back up now: database"
 msgstr "Hacer copia ahora: base de datos"
 
-#: includes/class-apgbmwp-admin.php:181
+#: includes/class-apgbmwp-admin.php:201
 msgid "Cancel what is running"
 msgstr "Cancelar lo que está en marcha"
 
-#: includes/class-apgbmwp-admin.php:182
+#: includes/class-apgbmwp-admin.php:202
 msgid "Test the newest backup (full version)"
 msgstr "Probar la copia más reciente (versión completa)"
 
-#: includes/class-apgbmwp-admin.php:186
+#: includes/class-apgbmwp-admin.php:206
 msgid "Apply"
 msgstr "Aplicar"
 
-#: includes/class-apgbmwp-admin.php:187
+#: includes/class-apgbmwp-admin.php:207
 msgid "Apply to selected sites"
 msgstr "Aplicar a los sitios seleccionados"
 
-#: includes/class-apgbmwp-admin.php:194
+#: includes/class-apgbmwp-admin.php:214
 msgid "There are no sites in this Dashboard yet."
 msgstr "Todavía no hay sitios en este Dashboard."
 
-#: includes/class-apgbmwp-admin.php:200
+#: includes/class-apgbmwp-admin.php:220
 msgid "Select all the sites shown"
 msgstr "Seleccionar todos los sitios mostrados"
 
-#: includes/class-apgbmwp-admin.php:201
+#: includes/class-apgbmwp-admin.php:221
+#: includes/class-apgbmwp-admin.php:583
 msgid "Site"
 msgstr "Sitio"
 
-#: includes/class-apgbmwp-admin.php:202 includes/class-apgbmwp-admin.php:545
+#: includes/class-apgbmwp-admin.php:222
+#: includes/class-apgbmwp-admin.php:584
+#: includes/class-apgbmwp-admin.php:668
 msgid "State"
 msgstr "Estado"
 
-#: includes/class-apgbmwp-admin.php:203 includes/class-apgbmwp-admin.php:546
+#: includes/class-apgbmwp-admin.php:223
+#: includes/class-apgbmwp-admin.php:669
 msgid "Version"
 msgstr "Versión"
 
-#: includes/class-apgbmwp-admin.php:204 includes/class-apgbmwp-admin.php:524
+#: includes/class-apgbmwp-admin.php:224
+#: includes/class-apgbmwp-admin.php:585
+#: includes/class-apgbmwp-admin.php:647
 msgid "Last backup"
 msgstr "Última copia"
 
-#: includes/class-apgbmwp-admin.php:205
+#: includes/class-apgbmwp-admin.php:225
 msgid "New data"
 msgstr "Datos nuevos"
 
-#: includes/class-apgbmwp-admin.php:206 includes/class-apgbmwp-admin.php:547
+#: includes/class-apgbmwp-admin.php:226
+#: includes/class-apgbmwp-admin.php:670
 msgid "Last job"
 msgstr "Último trabajo"
 
-#: includes/class-apgbmwp-admin.php:207 includes/class-apgbmwp-admin.php:525
+#: includes/class-apgbmwp-admin.php:227
+#: includes/class-apgbmwp-admin.php:648
 msgid "Next backup"
 msgstr "Próxima copia"
 
-#: includes/class-apgbmwp-admin.php:208 includes/class-apgbmwp-admin.php:397 includes/class-apgbmwp-admin.php:549
+#: includes/class-apgbmwp-admin.php:228
+#: includes/class-apgbmwp-admin.php:417
+#: includes/class-apgbmwp-admin.php:672
+#: includes/class-apgbmwp-primary.php:118
 msgid "Backups"
 msgstr "Copias"
 
-#: includes/class-apgbmwp-admin.php:209 includes/class-apgbmwp-admin.php:550
+#: includes/class-apgbmwp-admin.php:229
+#: includes/class-apgbmwp-admin.php:673
 msgid "Space used"
 msgstr "Espacio ocupado"
 
-#: includes/class-apgbmwp-admin.php:210
+#: includes/class-apgbmwp-admin.php:230
 msgid "Result"
 msgstr "Resultado"
 
-#: includes/class-apgbmwp-admin.php:260
+#: includes/class-apgbmwp-admin.php:280
 msgid "Sites up to date"
 msgstr "Sitios al día"
 
-#: includes/class-apgbmwp-admin.php:265
+#: includes/class-apgbmwp-admin.php:285
 msgid "Sites needing attention"
 msgstr "Sitios que necesitan atención"
 
-#: includes/class-apgbmwp-admin.php:270
+#: includes/class-apgbmwp-admin.php:290
 msgid "Running now"
 msgstr "En marcha ahora"
 
-#: includes/class-apgbmwp-admin.php:275
+#: includes/class-apgbmwp-admin.php:295
 msgid "Backups kept"
 msgstr "Copias guardadas"
 
-#: includes/class-apgbmwp-admin.php:280
+#: includes/class-apgbmwp-admin.php:300
 msgid "Without APG Backup Suite"
 msgstr "Sin APG Backup Suite"
 
-#: includes/class-apgbmwp-admin.php:465
+#: includes/class-apgbmwp-admin.php:485
 msgid "APG Backup Suite: refresh status"
 msgstr "APG Backup Suite: actualizar estado"
 
-#: includes/class-apgbmwp-admin.php:466
+#: includes/class-apgbmwp-admin.php:486
 msgid "APG Backup Suite: back up now"
 msgstr "APG Backup Suite: hacer copia ahora"
 
-#: includes/class-apgbmwp-admin.php:522
+#: includes/class-apgbmwp-admin.php:645
 msgid "Backups of this site, from the last sync."
 msgstr "Copias de este sitio, según la última sincronización."
 
-#: includes/class-apgbmwp-admin.php:529
+#: includes/class-apgbmwp-admin.php:652
 msgid "APG Backup Suite is not installed or active on this site, or the site has not been synced since it was."
 msgstr "APG Backup Suite no está instalado o activo en este sitio, o el sitio no se ha sincronizado desde entonces."
 
-#: includes/class-apgbmwp-admin.php:536
+#: includes/class-apgbmwp-admin.php:659
 msgid "Back up now"
 msgstr "Hacer copia ahora"
 
-#: includes/class-apgbmwp-admin.php:537
+#: includes/class-apgbmwp-admin.php:660
 msgid "Show backups"
 msgstr "Ver las copias"
 
-#: includes/class-apgbmwp-admin.php:538
+#: includes/class-apgbmwp-admin.php:661
 msgid "Test the newest backup"
 msgstr "Probar la copia más reciente"
 
-#: includes/class-apgbmwp-admin.php:539
+#: includes/class-apgbmwp-admin.php:662
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: includes/class-apgbmwp-admin.php:548
+#: includes/class-apgbmwp-admin.php:671
 msgid "New data in the last backup"
 msgstr "Datos nuevos en la última copia"
 
-#: includes/class-apgbmwp-admin.php:551
+#: includes/class-apgbmwp-admin.php:674
 msgid "Destinations"
 msgstr "Destinos"
 
-#: includes/class-apgbmwp-admin.php:552
+#: includes/class-apgbmwp-admin.php:675
 msgid "Warnings"
 msgstr "Avisos"
 
-#: includes/class-apgbmwp-admin.php:553
+#: includes/class-apgbmwp-admin.php:676
 msgid "Restore test"
 msgstr "Prueba de restauración"
 
-#: includes/class-apgbmwp-admin.php:563
+#: includes/class-apgbmwp-admin.php:605
+#: includes/class-apgbmwp-admin.php:685
 msgid "Backups of every site"
 msgstr "Copias de todos los sitios"
 
@@ -435,7 +450,8 @@ msgstr "En marcha"
 msgid "No backups yet"
 msgstr "Sin copias todavía"
 
-#: includes/class-apgbmwp-format.php:78 includes/class-apgbmwp-format.php:113
+#: includes/class-apgbmwp-format.php:78
+#: includes/class-apgbmwp-format.php:140
 msgid "Not installed"
 msgstr "No instalado"
 
@@ -444,77 +460,98 @@ msgid "Finished"
 msgstr "Terminado"
 
 #. translators: %s: why the job failed.
-#: includes/class-apgbmwp-format.php:98
+#: includes/class-apgbmwp-format.php:99
 #, php-format
 msgid "Failed: %s"
 msgstr "Ha fallado: %s"
 
-#: includes/class-apgbmwp-format.php:99
+#: includes/class-apgbmwp-format.php:100
 msgid "Failed"
 msgstr "Ha fallado"
 
-#: includes/class-apgbmwp-format.php:101
+#: includes/class-apgbmwp-format.php:103
 msgid "Cancelled"
 msgstr "Cancelado"
 
-#: includes/class-apgbmwp-format.php:115
+#: includes/class-apgbmwp-format.php:142
 msgid "Full"
 msgstr "Completa"
 
-#: includes/class-apgbmwp-format.php:115
+#: includes/class-apgbmwp-format.php:142
 msgid "Free"
 msgstr "Gratuita"
 
-#: includes/class-apgbmwp-format.php:126 includes/class-apgbmwp-format.php:193
+#: includes/class-apgbmwp-format.php:153
+#: includes/class-apgbmwp-format.php:222
 msgid "None"
 msgstr "Ninguno"
 
 #. translators: %s: name of a destination.
-#: includes/class-apgbmwp-format.php:136
+#: includes/class-apgbmwp-format.php:163
 #, php-format
 msgid "%s, switched off"
 msgstr "%s, desactivado"
 
-#: includes/class-apgbmwp-format.php:182
+#: includes/class-apgbmwp-format.php:211
 msgid "None yet"
 msgstr "Ninguna todavía"
 
-#: includes/class-apgbmwp-format.php:185
+#: includes/class-apgbmwp-format.php:214
 msgid "Not scheduled"
 msgstr "Sin programar"
 
-#: includes/class-apgbmwp-format.php:185
+#: includes/class-apgbmwp-format.php:214
 msgid "As soon as possible"
 msgstr "Lo antes posible"
 
-#: includes/class-apgbmwp-format.php:197
+#: includes/class-apgbmwp-format.php:226
 msgid "Not tested yet"
 msgstr "Sin probar todavía"
 
-#: includes/class-apgbmwp-format.php:198
+#: includes/class-apgbmwp-format.php:227
 msgid "Passed"
 msgstr "Superada"
 
-#: includes/class-apgbmwp-format.php:198
+#: includes/class-apgbmwp-format.php:227
 msgid "Problems found"
 msgstr "Con problemas"
 
-#: includes/class-apgbmwp-plugin.php:214
+#: includes/class-apgbmwp-plugin.php:215
 msgid "APG Backup Suite for MainWP needs the MainWP Dashboard plugin installed and active."
 msgstr "APG Backup Suite for MainWP necesita el plugin MainWP Dashboard instalado y activo."
 
-#: includes/class-apgbmwp-admin.php
+#: includes/class-apgbmwp-admin.php:187
 msgid "Failing, with warnings or without backups"
 msgstr "Con fallos, con avisos o sin copias"
 
-#: includes/class-apgbmwp-admin.php
+#: includes/class-apgbmwp-admin.php:565
 msgid "Backups of every site, from the last sync."
 msgstr "Copias de todos los sitios, según la última sincronización."
 
-#: includes/class-apgbmwp-admin.php
+#: includes/class-apgbmwp-admin.php:599
 msgid "No site reports APG Backup Suite yet. Sync your sites to see their backups here."
 msgstr "Ningún sitio comunica todavía APG Backup Suite. Sincroniza tus sitios para ver aquí sus copias."
 
-#: includes/class-apgbmwp-admin.php
+#: includes/class-apgbmwp-admin.php:601
 msgid "No site needs attention."
 msgstr "Ningún sitio necesita atención."
+
+#: includes/class-apgbmwp-format.php:118
+msgid "Conversion of an old backup"
+msgstr "Conversión de una copia antigua"
+
+#: includes/class-apgbmwp-format.php:120
+msgid "Backup to download"
+msgstr "Copia para descargar"
+
+#: includes/class-apgbmwp-format.php:122
+msgid "ZIP to import"
+msgstr "ZIP para importar"
+
+#: includes/class-apgbmwp-format.php:124
+msgid "Free up space"
+msgstr "Liberar espacio"
+
+#: includes/class-apgbmwp-format.php:126
+msgid "Copy for a test environment"
+msgstr "Copia para un entorno de pruebas"

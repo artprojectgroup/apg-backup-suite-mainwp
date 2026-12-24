@@ -91,14 +91,41 @@ class APGBMWP_Format {
 		}
 		switch ( $job['status'] ) {
 			case 'done':
-				return __( 'Finished', 'apg-backup-suite-mainwp' );
+				$label = __( 'Finished', 'apg-backup-suite-mainwp' );
+				break;
 			case 'failed':
-				return '' !== $job['error']
+				$label = '' !== $job['error']
 					/* translators: %s: why the job failed. */
 					? sprintf( __( 'Failed: %s', 'apg-backup-suite-mainwp' ), $job['error'] )
 					: __( 'Failed', 'apg-backup-suite-mainwp' );
+				break;
 			default:
-				return __( 'Cancelled', 'apg-backup-suite-mainwp' );
+				$label = __( 'Cancelled', 'apg-backup-suite-mainwp' );
+		}
+		$side = self::side_job( $job['type'] );
+		return '' !== $side ? $side . ' · ' . $label : $label;
+	}
+
+	/**
+	 * Name of a job that is not a backup nor a restore, so its end is not read as theirs.
+	 *
+	 * @param string $type Type of job.
+	 * @return string Empty for the others.
+	 */
+	private static function side_job( $type ) {
+		switch ( $type ) {
+			case 'convert':
+				return __( 'Conversion of an old backup', 'apg-backup-suite-mainwp' );
+			case 'export':
+				return __( 'Backup to download', 'apg-backup-suite-mainwp' );
+			case 'fetch':
+				return __( 'ZIP to import', 'apg-backup-suite-mainwp' );
+			case 'free':
+				return __( 'Free up space', 'apg-backup-suite-mainwp' );
+			case 'staging':
+				return __( 'Copy for a test environment', 'apg-backup-suite-mainwp' );
+			default:
+				return '';
 		}
 	}
 
@@ -159,7 +186,7 @@ class APGBMWP_Format {
 			'installed'    => is_array( $data ),
 			'complete'     => is_array( $data ) && $data['complete'],
 			'busy'         => is_array( $data ) && $data['busy'],
-			'failed'       => is_array( $data ) && is_array( $data['last_job'] ) && 'failed' === $data['last_job']['status'],
+			'failed'       => APGBMWP_Data::job_failed( $data ),
 			'warned'       => is_array( $data ) && ! empty( $data['health'] ),
 			'state'        => $state,
 			'state_label'  => self::state_label( $state ),
