@@ -6,7 +6,7 @@ Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: mainwp
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -70,6 +70,9 @@ In the backup settings of MainWP, choose *APG Backup Suite* as the primary backu
 The figures arrive with that part of the sync. If it is disabled in the MainWP sync settings, use *Refresh status* to read each site on demand.
 
 == Changelog ==
+= 0.1.2 =
+* A site no longer shows as «Not installed» after updating something on it from MainWP: its data stays until the next sync.
+
 = 0.1.1 =
 * A site is no longer shown as failing when what failed was not a backup, such as the conversion of an old one; the last job says what it was.
 

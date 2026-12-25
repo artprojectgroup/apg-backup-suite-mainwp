@@ -13,6 +13,13 @@ defined( 'ABSPATH' ) || exit;
 class APGBMWP_Sync {
 
 	/**
+	 * Sites asked for their APG Backup Suite block in this request, by ID.
+	 *
+	 * @var array<int,bool>
+	 */
+	private static $asked = array();
+
+	/**
 	 * Register the hooks. They run during cron syncs too, so they do not depend on the user.
 	 *
 	 * @return void
@@ -34,6 +41,9 @@ class APGBMWP_Sync {
 			$others_data = array();
 		}
 		$others_data['apg_backup'] = 1;
+		if ( is_object( $website ) && ! empty( $website->id ) ) {
+			self::$asked[ (int) $website->id ] = true;
+		}
 		return $others_data;
 	}
 
@@ -53,7 +63,17 @@ class APGBMWP_Sync {
 			return;
 		}
 
+		// MainWP also fires this action with the reply of an update, an installation or any other
+		// change it makes on a site, which brings the general data of the site and never this
+		// block, because nobody asked for it. Read as «not installed», every site showed so from
+		// its last update to its next whole sync.
+		$asked = ! empty( self::$asked[ (int) $website->id ] );
+		unset( self::$asked[ (int) $website->id ] );
+
 		if ( ! array_key_exists( 'apg_backup', $information ) ) {
+			if ( ! $asked ) {
+				return;
+			}
 			// The child only answers when "othersData" is part of the sync. If the Dashboard
 			// was told not to sync it, a missing key says nothing about APG Backup Suite.
 			if ( self::others_data_synced( get_option( 'mainwp_settings_sync_data' ) ) ) {

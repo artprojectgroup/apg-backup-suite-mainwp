@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: APG Backup Suite for MainWP 0.1.1\n"
+"Project-Id-Version: APG Backup Suite for MainWP 0.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/apg-backup-suite-mainwp\n"
 "Last-Translator: Art Project Group\n"
 "Language-Team: Art Project Group\n"

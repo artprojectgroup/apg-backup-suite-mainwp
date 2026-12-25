@@ -14,7 +14,7 @@ Requires PHP: 7.4
 
 Requires Plugins: mainwp
 
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 
 License: GNU General Public License v3 or later
 
@@ -99,6 +99,10 @@ En los ajustes de copia de seguridad de MainWP, elige *APG Backup Suite* como si
 Las cifras llegan con esa parte de la sincronización. Si está desactivada en los ajustes de sincronización de MainWP, usa *Actualizar estado* para leer cada sitio cuando lo necesites.
 
 ## Changelog
+
+### 0.1.2
+
+* Un sitio ya no pasa a «No instalado» al actualizar algo en él desde MainWP: conserva sus datos hasta la siguiente sincronización.
 
 ### 0.1.1
 
